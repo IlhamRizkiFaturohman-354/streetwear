@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KANIL Store — Streetwear Edition</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1>KANIL Store </h1>
+      <div id="cart-info" class="cart-header">
+        🛒 <span id="cart-count">0</span> item — Rp <span id="cart-total">0</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Katalog Produk</h2>
+      <p>Temukan gaya kamu! <strong>Pilih produk</strong> dan tekan Tambah ke Keranjang untuk lanjut checkout.</p>
+    </section>
+
+    <section id="products" class="products-grid"></section>
+  </main>
+
+  <!-- Modal Keranjang -->
+  <div id="cart-modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <h2>Keranjang Belanja</h2>
+      <div id="cart-items"></div>
+      <hr>
+      <p><strong>Total:</strong> Rp <span id="cart-total-bottom">0</span></p>
+      <button id="checkout" class="btn">Checkout</button>
+      <button id="clear-cart" class="btn-cancel">Kosongkan</button>
+      <button id="close-cart" class="btn-cancel">Tutup</button>
+    </div>
+  </div>
+
+  <!-- Modal Checkout -->
+  <div id="checkout-form" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <h2>Form Checkout</h2>
+      <form id="formData">
+        <label>Nama Lengkap</label>
+        <input type="text" id="nama" required>
+
+        <label>Alamat</label>
+        <textarea id="alamat" required></textarea>
+
+        <label>Nomor HP</label>
+        <input type="text" id="nomor" required>
+
+        <label>Metode Pembayaran</label>
+        <select id="payment" required>
+          <option value="">Pilih Metode</option>
+          <option>Transfer Bank</option>
+          <option>COD (Bayar di Tempat)</option>
+          <option>E-Wallet (Dana/OVO/Gopay)</option>
+        </select>
+
+        <button type="submit" class="btn">Kirim Pesanan</button>
+        <button type="button" id="close-checkout" class="btn-cancel">Batal</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Snackbar Notifikasi -->
+  <div id="snackbar" class="snackbar hidden">Produk ditambahkan ke keranjang</div>
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2025 KANIL Store — Streetwear Edition</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
